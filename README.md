@@ -1,3 +1,5 @@
+> **Archived.** Consolidated into [`iotdb-data-browser`](https://github.com/iotdb-ecosystem/iotdb-data-browser) and [`iotdb-rest-dashboard`](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard).
+
 # IoTDB Studio Data Client
 
 A .NET data client for desktop workbench result grids. It maps REST responses from both the Tree and Table models into strongly typed `DataTable` instances.

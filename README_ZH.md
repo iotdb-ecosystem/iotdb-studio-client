@@ -1,3 +1,5 @@
+> **已归档。** 功能已合并到 [`iotdb-data-browser`](https://github.com/iotdb-ecosystem/iotdb-data-browser) 与 [`iotdb-rest-dashboard`](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard)。
+
 # IoTDB Studio 数据客户端
 
 面向桌面工作台结果网格的 .NET 数据客户端，可将树模型和表模型的 REST 响应映射为强类型 `DataTable`。
