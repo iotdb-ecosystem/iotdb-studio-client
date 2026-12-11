@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'   # must match <TargetFramework> in the csproj files
+      - name: Build
+        run: dotnet build IotdbStudioClient.sln -c Release
+      - name: Test
+        run: dotnet test IotdbStudioClient.sln -c Release --no-build
