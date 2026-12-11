@@ -36,7 +36,3 @@ dotnet test Iotdb.Studio.Client.Tests/Iotdb.Studio.Client.Tests.csproj
 ```
 
 Tests run against a mocked HTTP handler and require no server.
-
-## Provenance
-
-This project is the Apache IoTDB counterpart of [`maikebing/Taos.Studio`](https://github.com/maikebing/Taos.Studio), a TDengine GUI tool integration. The upstream repository publishes no reusable license, so this is an independent implementation written for Apache IoTDB and referenced for scope and behaviour only; no upstream code is included.
